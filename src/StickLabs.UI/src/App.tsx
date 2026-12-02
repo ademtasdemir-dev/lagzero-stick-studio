@@ -710,7 +710,7 @@ export function App() {
                   className="btn"
                   style={{ fontSize: 11.5, padding: '6px 8px', justifyContent: 'center' }}
                   type="button"
-                  onClick={() => invokeHost('openExternalUrl', { url: 'https://github.com/sikkkilaci/lagzero-stick-studio' })}
+                  onClick={() => invokeHost('openExternalUrl', { url: 'https://github.com/ademtasdemir-dev/lagzero-stick-studio' })}
                 >
                   GitHub
                 </button>

@@ -12,5 +12,5 @@ Offizielles **LAG|ZERØ** Community Release als eigenstaendige Windows Anwendung
 
 ### Download & Pruefsumme
 * **Windows Setup EXE:** `LAGZERO-Stick-Studio-Setup-x64-v1.0.0.exe` (`43,90 MB`, Self Contained inkl. .NET 10 Windows Desktop Runtime)
-* **SHA 256:** `E1C0329C8CC8106FA0483EA1F6908FD69DBC4C69C9201D1AD570F82892B6A5A2`
+* **SHA 256:** `EF41899E58F783932FD4BB41BC8626A4295A7713DAC4C2D031446B2CC0811A3F`
 * **Discord Community:** https://discord.gg/wUFMj2dGX8

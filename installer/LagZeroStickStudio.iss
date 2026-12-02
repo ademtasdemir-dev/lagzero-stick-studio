@@ -3,7 +3,7 @@
 #define MyAppSafeName "LAGZERO Stick Studio"
 #define MyAppVersion "1.0.0"
 #define MyAppPublisher "LAG|ZERØ"
-#define MyAppURL "https://github.com/sikkkilaci/lagzero-stick-studio"
+#define MyAppURL "https://github.com/ademtasdemir-dev/lagzero-stick-studio"
 #define MyAppDiscordURL "https://discord.gg/wUFMj2dGX8"
 #define MyAppExeName "LagZeroStickStudio.exe"
 

@@ -5,8 +5,8 @@
   <p>Natives Windows Präzisionswerkzeug für 8000 Hz Controller Telemetrie, Jitter Benchmarks, Antwortkurven, Aim Training, OBS Stream Overlays und GameSir 8K Onboard Sync.</p>
 
   <p>
-    <a href="https://github.com/sikkkilaci/lagzero-stick-studio/releases/latest">
-      <img src="https://img.shields.io/github/v/release/sikkkilaci/lagzero-stick-studio?style=for-the-badge&color=F43F5E&label=DOWNLOAD" alt="Download Release" />
+    <a href="https://github.com/ademtasdemir-dev/lagzero-stick-studio/releases/latest">
+      <img src="https://img.shields.io/github/v/release/ademtasdemir-dev/lagzero-stick-studio?style=for-the-badge&color=F43F5E&label=DOWNLOAD" alt="Download Release" />
     </a>
     <a href="https://discord.gg/wUFMj2dGX8">
       <img src="https://img.shields.io/badge/DISCORD-LAG%7CZER%C3%98%20COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="LAG|ZERØ Discord" />
@@ -21,8 +21,8 @@
 
 Eigenständiger Windows Installer inklusive `.NET 10` Windows Desktop Runtime, eigenem `LAG|ZERØ` App Icon, Windows Startmenü Eintrag, optionaler Desktop Verknüpfung und sauberem Uninstaller. Keine Admin Rechte, kein Kontozwang, 0 % Hintergrundlast im Spielbetrieb.
 
-* **Setup EXE:** [`LAGZERO-Stick-Studio-Setup-x64-v1.0.0.exe`](https://github.com/sikkkilaci/lagzero-stick-studio/releases/download/v1.0.0/LAGZERO-Stick-Studio-Setup-x64-v1.0.0.exe) (`43,90 MB`, Self Contained)
-* **SHA 256:** `E1C0329C8CC8106FA0483EA1F6908FD69DBC4C69C9201D1AD570F82892B6A5A2`
+* **Setup EXE:** [`LAGZERO-Stick-Studio-Setup-x64-v1.0.0.exe`](https://github.com/ademtasdemir-dev/lagzero-stick-studio/releases/download/v1.0.0/LAGZERO-Stick-Studio-Setup-x64-v1.0.0.exe) (`43,90 MB`, Self Contained)
+* **SHA 256:** `EF41899E58F783932FD4BB41BC8626A4295A7713DAC4C2D031446B2CC0811A3F`
 * **Community & Support:** [LAG|ZERØ Discord Server beitreten](https://discord.gg/wUFMj2dGX8)
 
 ---
