@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LAG|ZERØ STICK STUDIO · Projektübersicht</title>
+  <style>
+    :root {
+      --bg: #090b0f; --surface: #10131a; --surface-2: #171b24;
+      --border: rgba(203,213,225,0.12); --text: #f4f6fa; --text-2: #a1acc0;
+      --red: #f43f5e; --indigo: #6366f1; --ok: #10b981;
+      --font-ui: 'Inter', 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif;
+      --font-mono: 'JetBrains Mono', 'Cascadia Mono', Consolas, monospace;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--font-ui); background: var(--bg); color: var(--text); padding: 40px 24px; line-height: 1.55; }
+    .wrap { max-width: 920px; margin: 0 auto; }
+    .hero { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 26px 28px; display: flex; align-items: center; gap: 20px; margin-bottom: 20px; }
+    .hero img { width: 72px; height: 72px; }
+    .eyebrow { font-family: var(--font-mono); font-size: 11px; color: var(--red); letter-spacing: 0.09em; font-weight: 700; margin-bottom: 4px; }
+    h1 { font-size: 24px; letter-spacing: -0.02em; }
+    p { color: var(--text-2); font-size: 13.5px; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 20px; }
+    .card { display: block; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px; text-decoration: none; color: inherit; }
+    .card:hover { border-color: var(--red); background: var(--surface-2); }
+    .tag { font-family: var(--font-mono); font-size: 11px; color: var(--indigo); font-weight: 600; margin-bottom: 6px; }
+    .card h2 { font-size: 15px; margin-bottom: 4px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn { display: inline-block; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-size: 13px; font-weight: 600; }
+    .btn-red { background: var(--red); color: #fff; }
+    .btn-discord { background: #5865f2; color: #fff; }
+    .btn-ghost { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <img src="./assets/lagzero-logo.svg" alt="LAG|ZERØ Logo" />
+      <div>
+        <div class="eyebrow">LAG|ZERØ VERIFIED · TESTED. MEASURED. OPTIMIZED.</div>
+        <h1>LAG|ZERØ STICK STUDIO v1.0.0</h1>
+        <p>Gebrandetes Windows Produkt mit 8000 Hz Telemetrie, Kurven Studio, Aim Labor, GameSir 8K Onboard Sync und Discord Community Integration.</p>
+      </div>
+    </header>
+    <section class="grid">
+      <a class="card" href="../README.md"><div class="tag">README</div><h2>Produktbeschreibung & Build Anleitung</h2><p>Funktionsübersicht, Download Links, SHA 256 und Entwickler Befehle.</p></a>
+      <a class="card" href="./RELEASE_NOTES_v1.0.0.md"><div class="tag">RELEASE v1.0.0</div><h2>Release Notes & Prüfsumme</h2><p>Vollständige Zusammenfassung von Release 1.0.0 inkl. Prüfsummen.</p></a>
+      <a class="card" href="./qa_selftest.json"><div class="tag">QA REPORT</div><h2>Laufzeitdiagnose installierte EXE</h2><p>Automatischer Selbsttest aus %LOCALAPPDATA%\Programs\LAGZERO Stick Studio.</p></a>
+      <a class="card" href="./assets/lagzero-logo.svg"><div class="tag">BRANDING</div><h2>LAG|ZERØ Vektor Logo (SVG)</h2><p>Skalierbares Carbon/Silber/Rot/Indigo Emblem für App, OBS und Web.</p></a>
+    </section>
+    <div class="actions">
+      <a class="btn btn-red" href="./LAGZERO_Stick_Studio_v1.0.0_Doku.zip" download>Dokumentation als ZIP herunterladen</a>
+      <a class="btn btn-discord" href="https://discord.gg/wUFMj2dGX8" target="_blank" rel="noopener">LAG|ZERØ Discord beitreten</a>
+      <a class="btn btn-ghost" href="https://github.com/sikkkilaci/lagzero-stick-studio" target="_blank" rel="noopener">GitHub Repository (sikkkilaci)</a>
+    </div>
+  </div>
+</body>
+</html>
